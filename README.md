@@ -7,7 +7,7 @@ name, English and Ukrainian titles, links to the official PDF and to the editabl
 - `data/ex-forms.csv` — the same forms as a flat table
 
 Source: [Ministerio de Inclusión, Seguridad Social y Migraciones — Modelos generales](https://www.inclusion.gob.es/web/migraciones/modelos-generales),
-checked on **3 October 2026**. Every PDF link was compared with the official page (54 of 54 match).
+checked on **22 December 2026**. Every PDF link was compared with the official page (54 of 54 match).
 
 ## Fields
 
@@ -40,12 +40,12 @@ Data: [CC BY 4.0](LICENSE). Credit: «Spain immigration forms dataset, guiaextra
 
 Los 27 formularios oficiales de extranjería (modelos EX) en una lista abierta: código, nombre oficial, título en inglés y
 ucraniano, enlace al PDF oficial y al PDF editable, y una guía paso a paso cuando la hay. Fuente: página «Modelos generales»
-del Ministerio de Inclusión, revisada el 3 de octubre de 2026. No es una fuente oficial: descarga siempre el formulario
+del Ministerio de Inclusión, revisada el 22 de diciembre de 2026. No es una fuente oficial: descarga siempre el formulario
 desde inclusion.gob.es. Guía explicada: [guiaextranjeros.es/formularios-ex-extranjeria](https://guiaextranjeros.es/formularios-ex-extranjeria/).
 
 ## Українська
 
 Усі 27 офіційних бланків extranjería (EX) в одному відкритому списку: код, офіційна назва іспанською, назва англійською й
 українською, посилання на офіційний PDF і на PDF для заповнення, а також покроковий посібник, якщо він є. Джерело: сторінка
-«Modelos generales» Міністерства інклюзії, перевірено 3 жовтня 2026. Це не офіційне джерело: завантажуй бланк лише з
+«Modelos generales» Міністерства інклюзії, перевірено 22 грудня 2026. Це не офіційне джерело: завантажуй бланк лише з
 inclusion.gob.es. Пояснення українською: [guiaextranjeros.es/uk/formularios-ex-extranjeria](https://guiaextranjeros.es/uk/formularios-ex-extranjeria/).

@@ -1,7 +1,7 @@
 {
   "source": "https://www.inclusion.gob.es/web/migraciones/modelos-generales",
   "publisher": "Ministerio de Inclusión, Seguridad Social y Migraciones (Spain)",
-  "retrieved": "2026-10-03",
+  "retrieved": "2026-12-22",
   "count": 27,
   "removed_codes": {
     "codes": [
@@ -21,8 +21,8 @@
       "title_en": "Long-term stay authorisation (studies, training, volunteering)",
       "title_uk": "Дозвіл на тривале перебування (навчання, підготовка, волонтерство)",
       "category": "stay",
-      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex00-formulario-autorizacion-de-estancia-de-larga-duracion",
-      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex00-formulario-autorizacion-de-estancia-de-larga-duracion-editable",
+      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex00-formulario-autorizacion-de-estancia-de-larga-duracion.pdf",
+      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex00-formulario-autorizacion-de-estancia-de-larga-duracion-editable.pdf",
       "guide": {
         "es": "https://guiaextranjeros.es/estancia-por-estudios/",
         "en": "https://guiaextranjeros.es/en/estancia-por-estudios/",
@@ -35,8 +35,8 @@
       "title_en": "Non-lucrative temporary residence authorisation",
       "title_uk": "Дозвіл на тимчасове проживання без права на роботу (no lucrativa)",
       "category": "residence",
-      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex01-formulario-autorizacion-de-residencia-temporal-no-lucrativa-1",
-      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex01-formulario-autorizacion-de-residencia-temporal-no-lucrativa-editable-1",
+      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex01-formulario-autorizacion-de-residencia-temporal-no-lucrativa-1.pdf",
+      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex01-formulario-autorizacion-de-residencia-temporal-no-lucrativa-editable-1.pdf",
       "guide": {
         "es": "https://guiaextranjeros.es/residencia-no-lucrativa/",
         "en": "https://guiaextranjeros.es/en/residencia-no-lucrativa/",
@@ -63,8 +63,8 @@
       "title_en": "Temporary residence and employment authorisation, or employment authorisation (employee)",
       "title_uk": "Дозвіл на тимчасове проживання й роботу за наймом або дозвіл на роботу за наймом",
       "category": "work",
-      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex03-formulario-autorizacion-de-residencia-temporal-y-trabajo-por-cuenta-ajena-o-autorizacion-de-trabajo-por-cuenta-ajena-1",
-      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex03-formulario-autorizacion-de-residencia-temporal-y-trabajo-por-cuenta-ajena-o-autorizacion-de-trabajo-por-cuenta-ajena-editable-1",
+      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex03-formulario-autorizacion-de-residencia-temporal-y-trabajo-por-cuenta-ajena-o-autorizacion-de-trabajo-por-cuenta-ajena-1.pdf",
+      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex03-formulario-autorizacion-de-residencia-temporal-y-trabajo-por-cuenta-ajena-o-autorizacion-de-trabajo-por-cuenta-ajena-editable-1.pdf",
       "guide": {
         "es": "https://guiaextranjeros.es/residencia-y-trabajo/",
         "en": "https://guiaextranjeros.es/en/residencia-y-trabajo/",
@@ -77,8 +77,8 @@
       "title_en": "Residence authorisation for internships (prácticas)",
       "title_uk": "Дозвіл на проживання для стажування (prácticas)",
       "category": "stay",
-      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex04-formulario-autorizacion-de-residencia-para-pacticas",
-      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex04-formulario-autorizacion-de-residencia-para-pacticas-editable",
+      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex04-formulario-autorizacion-de-residencia-para-pacticas.pdf",
+      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex04-formulario-autorizacion-de-residencia-para-pacticas-editable.pdf",
       "guide": null,
       "note": "The official name contains a typo (\"pácticas\" for \"prácticas\"); kept verbatim."
     },
@@ -88,8 +88,8 @@
       "title_en": "Residence and work authorisation for seasonal activities",
       "title_uk": "Дозвіл на проживання й роботу для сезонної діяльності",
       "category": "work",
-      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex06-formulario-autorizacion-de-residencia-y-trabajo-para-actividades-temporada",
-      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex06-formulario-autorizacion-de-residencia-y-trabajo-para-actividades-temporada-editable",
+      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex06-formulario-autorizacion-de-residencia-y-trabajo-para-actividades-temporada.pdf",
+      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex06-formulario-autorizacion-de-residencia-y-trabajo-para-actividades-temporada-editable.pdf",
       "guide": null
     },
     {
@@ -98,8 +98,8 @@
       "title_en": "Temporary residence and self-employment authorisation",
       "title_uk": "Дозвіл на тимчасове проживання й роботу на себе (autónomo)",
       "category": "work",
-      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex07-formulario-autorizacion-de-residencia-temporal-y-trabajo-por-cuenta-propia",
-      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex07-formulario-autorizacion-de-residencia-temporal-y-trabajo-por-cuenta-propia-editable",
+      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex07-formulario-autorizacion-de-residencia-temporal-y-trabajo-por-cuenta-propia.pdf",
+      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex07-formulario-autorizacion-de-residencia-temporal-y-trabajo-por-cuenta-propia-editable.pdf",
       "guide": {
         "es": "https://guiaextranjeros.es/residencia-trabajo-cuenta-propia/",
         "en": "https://guiaextranjeros.es/en/residencia-trabajo-cuenta-propia/",
@@ -112,8 +112,8 @@
       "title_en": "Temporary residence authorisation with exemption from work authorisation",
       "title_uk": "Дозвіл на тимчасове проживання зі звільненням від дозволу на роботу",
       "category": "work",
-      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex09-formulario-autorizacion-de-residencia-temporal-con-excepcion-de-la-autorizacion-de-trabajo",
-      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex09-formulario-autorizacion-de-residencia-temporal-con-excepcion-de-la-autorizacion-de-trabajo-editable",
+      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex09-formulario-autorizacion-de-residencia-temporal-con-excepcion-de-la-autorizacion-de-trabajo.pdf",
+      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex09-formulario-autorizacion-de-residencia-temporal-con-excepcion-de-la-autorizacion-de-trabajo-editable.pdf",
       "guide": null
     },
     {
@@ -122,7 +122,7 @@
       "title_en": "Residence authorisation on exceptional circumstances",
       "title_uk": "Дозвіл на проживання за виняткових обставин",
       "category": "exceptional",
-      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex10-formulario-autorizacion-de-residencia-por-circunstancias-excepcionales-",
+      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex10-formulario-autorizacion-de-residencia-por-circunstancias-excepcionales-.pdf",
       "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex10.pdf",
       "guide": {
         "es": "https://guiaextranjeros.es/arraigo-tipos/",
@@ -136,8 +136,8 @@
       "title_en": "Long-term or EU long-term residence authorisation",
       "title_uk": "Дозвіл на тривале проживання або тривале проживання-ЄС",
       "category": "long-term",
-      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex11-formulario-autorizacion-de-residencia-de-larga-duracion-o-de-larga-duracion-ue-1",
-      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex11-formulario-autorizacion-de-residencia-de-larga-duracion-o-de-larga-duracion-ue-editable-1",
+      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex11-formulario-autorizacion-de-residencia-de-larga-duracion-o-de-larga-duracion-ue-1.pdf",
+      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex11-formulario-autorizacion-de-residencia-de-larga-duracion-o-de-larga-duracion-ue-editable-1.pdf",
       "guide": {
         "es": "https://guiaextranjeros.es/residencia-larga-duracion/",
         "en": "https://guiaextranjeros.es/en/residencia-larga-duracion/",
@@ -150,8 +150,8 @@
       "title_en": "Return authorisation (autorización de regreso)",
       "title_uk": "Дозвіл на повернення (autorización de regreso)",
       "category": "procedure",
-      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex13-formulario-autorizacion-de-regreso-1",
-      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex13-formulario-autorizacion-de-regreso-editable-1",
+      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex13-formulario-autorizacion-de-regreso-1.pdf",
+      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex13-formulario-autorizacion-de-regreso-editable-1.pdf",
       "guide": null
     },
     {
@@ -160,7 +160,7 @@
       "title_en": "NIE (foreigner identity number) and certificates",
       "title_uk": "NIE (ідентифікаційний номер іноземця) і довідки",
       "category": "identity",
-      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex15-formulario-solicitud-numero-de-identidad-de-extranjero-y-certificados",
+      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex15-formulario-solicitud-numero-de-identidad-de-extranjero-y-certificados.pdf",
       "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex15-formulario-solicitud-numero-de-identidad-de-extranjero-y-certificados-editable.pdf",
       "guide": {
         "es": "https://guiaextranjeros.es/nie-como-solicitar/",
@@ -174,8 +174,8 @@
       "title_en": "Application for a registration card (cédula de inscripción) or travel document",
       "title_uk": "Заява на реєстраційне посвідчення (cédula de inscripción) або проїзний документ",
       "category": "identity",
-      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex16-formulario-solicitud-cedula-de-inscripcion-o-titulo-de-viaje",
-      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex16-formulario-solicitud-cedula-de-inscripcion-o-titulo-de-viaje-editable",
+      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex16-formulario-solicitud-cedula-de-inscripcion-o-titulo-de-viaje.pdf",
+      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex16-formulario-solicitud-cedula-de-inscripcion-o-titulo-de-viaje-editable.pdf",
       "guide": null
     },
     {
@@ -184,8 +184,8 @@
       "title_en": "Application for the Foreigner Identity Card (TIE)",
       "title_uk": "Заява на картку іноземця (TIE)",
       "category": "identity",
-      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex17-formulario-solicitud-tarjeta-de-identidad-de-extranjero",
-      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex17-formulario-solicitud-tarjeta-de-identidad-de-extranjero-editable",
+      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex17-formulario-solicitud-tarjeta-de-identidad-de-extranjero.pdf",
+      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex17-formulario-solicitud-tarjeta-de-identidad-de-extranjero-editable.pdf",
       "guide": {
         "es": "https://guiaextranjeros.es/tie-como-obtener/",
         "en": "https://guiaextranjeros.es/en/tie-como-obtener/",
@@ -198,8 +198,8 @@
       "title_en": "Registration in the Central Register of Foreigners: residence of an EU citizen",
       "title_uk": "Внесення до Центрального реєстру іноземців: проживання громадянина ЄС",
       "category": "eu-regime",
-      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex18-formulario-inscripcion-en-el-rce-residencia-ciudadano-de-la-ue-1",
-      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex18-formulario-inscripcion-en-el-rce-residencia-ciudadano-de-la-ue-editable",
+      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex18-formulario-inscripcion-en-el-rce-residencia-ciudadano-de-la-ue-1.pdf",
+      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex18-formulario-inscripcion-en-el-rce-residencia-ciudadano-de-la-ue-editable.pdf",
       "guide": null
     },
     {
@@ -208,8 +208,8 @@
       "title_en": "Residence card for a family member of an EU citizen",
       "title_uk": "Картка проживання члена сім’ї громадянина ЄС",
       "category": "eu-regime",
-      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex19-formulario-tarjeta-de-residencia-de-familiar-de-ciudadano-de-la-ue",
-      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex19-formulario-tarjeta-de-residencia-de-familiar-de-ciudadano-de-la-ue-editable",
+      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex19-formulario-tarjeta-de-residencia-de-familiar-de-ciudadano-de-la-ue.pdf",
+      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex19-formulario-tarjeta-de-residencia-de-familiar-de-ciudadano-de-la-ue-editable.pdf",
       "guide": {
         "es": "https://guiaextranjeros.es/tarjeta-familiar-ciudadano-ue/",
         "en": "https://guiaextranjeros.es/en/tarjeta-familiar-ciudadano-ue/",
@@ -222,8 +222,8 @@
       "title_en": "Residence under Article 50 TEU for UK nationals",
       "title_uk": "Проживання за статтею 50 ДЄС для громадян Сполученого Королівства",
       "category": "brexit",
-      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex20-formulario-residencia-articulo-50-tue-para-nacionales-del-reino-unido-1",
-      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex20-formulario-residencia-articulo-50-tue-para-nacionales-del-reino-unido-editable",
+      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex20-formulario-residencia-articulo-50-tue-para-nacionales-del-reino-unido-1.pdf",
+      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex20-formulario-residencia-articulo-50-tue-para-nacionales-del-reino-unido-editable.pdf",
       "guide": null
     },
     {
@@ -232,8 +232,8 @@
       "title_en": "Residence under Article 50 TEU for third-country family members of UK nationals",
       "title_uk": "Проживання за статтею 50 ДЄС для членів сімей громадян Сполученого Королівства з третіх країн",
       "category": "brexit",
-      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex21-formulario-residencia-articulo-50-tue-para-3-s-paises-familiares-nacionales-reino-unido-1",
-      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex21-formulario-residencia-articulo-50-tue-para-3-s-paises-familiares-nacionales-reino-unido-editable",
+      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex21-formulario-residencia-articulo-50-tue-para-3-s-paises-familiares-nacionales-reino-unido-1.pdf",
+      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex21-formulario-residencia-articulo-50-tue-para-3-s-paises-familiares-nacionales-reino-unido-editable.pdf",
       "guide": null
     },
     {
@@ -242,8 +242,8 @@
       "title_en": "Article 50 TEU permit for UK frontier workers",
       "title_uk": "Дозвіл за статтею 50 ДЄС для прикордонних працівників зі Сполученого Королівства",
       "category": "brexit",
-      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex22-formulario-permiso-articulo-50-tue-para-trabajador-fronterizo-del-reino-unido-1",
-      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex22-formulario-permiso-articulo-50-tue-para-trabajador-fronterizo-del-reino-unido-editable",
+      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex22-formulario-permiso-articulo-50-tue-para-trabajador-fronterizo-del-reino-unido-1.pdf",
+      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex22-formulario-permiso-articulo-50-tue-para-trabajador-fronterizo-del-reino-unido-editable.pdf",
       "guide": null
     },
     {
@@ -252,8 +252,8 @@
       "title_en": "Card application (Article 18.4 of the Withdrawal Agreement)",
       "title_uk": "Заява на картку (стаття 18.4 Угоди про вихід)",
       "category": "brexit",
-      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex23-formulario-solicitud-de-tarjeta-art-18-4-del-acuerdo-de-retirada-",
-      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex23-formulario-solicitud-tarjeta-art-18-4-del-acuerdo-de-retirada-editable",
+      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex23-formulario-solicitud-de-tarjeta-art-18-4-del-acuerdo-de-retirada-.pdf",
+      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex23-formulario-solicitud-tarjeta-art-18-4-del-acuerdo-de-retirada-editable.pdf",
       "guide": null
     },
     {
@@ -262,8 +262,8 @@
       "title_en": "Temporary residence authorisation for family members of Spanish nationals",
       "title_uk": "Дозвіл на тимчасове проживання для членів сімей громадян Іспанії",
       "category": "family",
-      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex24-formulario-autorizacion-de-residencia-temporal-de-familiares-de-personas-con-nacionalidad-espanola-1",
-      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex24-formulario-autorizacion-de-residencia-temporal-de-familiares-de-personas-con-nacionalidad-espanola-editable-1",
+      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex24-formulario-autorizacion-de-residencia-temporal-de-familiares-de-personas-con-nacionalidad-espanola-1.pdf",
+      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex24-formulario-autorizacion-de-residencia-temporal-de-familiares-de-personas-con-nacionalidad-espanola-editable-1.pdf",
       "guide": {
         "es": "https://guiaextranjeros.es/residencia-familiar-ciudadano-espanol/",
         "en": "https://guiaextranjeros.es/en/residencia-familiar-ciudadano-espanol/",
@@ -276,7 +276,7 @@
       "title_en": "Temporary residence and temporary relocation of foreign minors",
       "title_uk": "Дозвіл на тимчасове проживання й тимчасове переміщення неповнолітніх іноземців",
       "category": "minors",
-      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex25-formulario-autorizacion-de-residencia-temporal-y-desplazamiento-temporal-de-menores-extranjeros-",
+      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex25-formulario-autorizacion-de-residencia-temporal-y-desplazamiento-temporal-de-menores-extranjeros-.pdf",
       "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex25.pdf",
       "guide": null
     },
@@ -286,8 +286,8 @@
       "title_en": "Modification of a residence or stay authorisation",
       "title_uk": "Зміна дозволу на проживання або перебування",
       "category": "procedure",
-      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex26-formulario-de-solicitud-modificacion-de-autorizacion-de-residencia-o-estancia-1",
-      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex26-formulario-de-solicitud-modificacion-de-autorizacion-de-residencia-o-estancia-editable-1",
+      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex26-formulario-de-solicitud-modificacion-de-autorizacion-de-residencia-o-estancia.pdf",
+      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex26-formulario-de-solicitud-modificacion-de-autorizacion-de-residencia-o-estancia-editable.pdf",
       "guide": null
     },
     {
@@ -296,8 +296,8 @@
       "title_en": "Application of Transitional Provision 2 of Royal Decree 1155/2024",
       "title_uk": "Заява про застосування перехідного положення 2 Королівського декрету 1155/2024",
       "category": "procedure",
-      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex28-formulario-solicitud-de-aplicacion-de-la-dt-2-rd-1155-2024",
-      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex28-formulario-solicitud-de-aplicacion-de-la-dt-2-rd-1155-2024-editable",
+      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex28-formulario-solicitud-de-aplicacion-de-la-dt-2-rd-1155-2024.pdf",
+      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex28-formulario-solicitud-de-aplicacion-de-la-dt-2-rd-1155-2024-editable.pdf",
       "guide": null
     },
     {
@@ -306,8 +306,8 @@
       "title_en": "Extension of a short-term stay",
       "title_uk": "Продовження короткострокового перебування",
       "category": "stay",
-      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex29-formulario-solicitud-de-prorroga-de-estancia-de-corta-duracion",
-      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex29-formulario-solicitud-de-prorroga-de-estancia-de-corta-duracion-editable",
+      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex29-formulario-solicitud-de-prorroga-de-estancia-de-corta-duracion.pdf",
+      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex29-formulario-solicitud-de-prorroga-de-estancia-de-corta-duracion-editable.pdf",
       "guide": null
     },
     {
@@ -326,8 +326,8 @@
       "title_en": "Residence on exceptional circumstances: extraordinary arraigo (Additional Provision 21)",
       "title_uk": "Проживання за виняткових обставин: надзвичайний arraigo (додаткове положення 21)",
       "category": "exceptional",
-      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex32-formulario-autorizacion-de-residencia-circunstancias-excepcionales-arraigo-extraordina-da21-",
-      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex32-formulario-autorizacion-de-residencia-circunstancias-excepcionales-arraigo-extraordina-da21-editable",
+      "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex32-formulario-autorizacion-de-residencia-circunstancias-excepcionales-arraigo-extraordinaria-da21-.pdf",
+      "pdf_editable_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex32-formulario-autorizacion-de-residencia-circunstancias-excepcionales-arraigo-extraordina-da21-editable.pdf",
       "guide": {
         "es": "https://guiaextranjeros.es/rd-316-2026-reforma-reglamento-extranjeria/",
         "en": "https://guiaextranjeros.es/en/rd-316-2026-reforma-reglamento-extranjeria/",
