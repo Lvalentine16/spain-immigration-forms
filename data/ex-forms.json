@@ -12,7 +12,7 @@
       "EX-27",
       "EX-30"
     ],
-    "note": "Not in the official catalogue since Royal Decree 1155/2024 (in force 20 May 2025); old PDFs with these codes are outdated."
+    "note": "Not on the official page when checked on 22 December 2026. PDFs with these codes may be outdated."
   },
   "forms": [
     {
@@ -119,7 +119,7 @@
     {
       "code": "EX-10",
       "name_es": "Formulario autorización de residencia por circunstancias excepcionales",
-      "title_en": "Residence authorisation on exceptional circumstances",
+      "title_en": "Residence authorisation on grounds of exceptional circumstances",
       "title_uk": "Дозвіл на проживання за виняткових обставин",
       "category": "exceptional",
       "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex10-formulario-autorizacion-de-residencia-por-circunstancias-excepcionales-.pdf",
@@ -313,7 +313,7 @@
     {
       "code": "EX-31",
       "name_es": "Formulario autorización de residencia por circunstancias excepcionales por razón de arraigo. Solicitantes PI (DA20º)",
-      "title_en": "Residence on exceptional circumstances (arraigo) for international protection applicants (Additional Provision 20)",
+      "title_en": "Residence on grounds of exceptional circumstances (arraigo) for international protection applicants (Additional Provision 20)",
       "title_uk": "Проживання за виняткових обставин (arraigo) для заявників на міжнародний захист (додаткове положення 20)",
       "category": "exceptional",
       "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex31-formulario-autorizacion-de-residencia-por-circunstancias-excepcionales-por-razon-de-arraigo.pdf",
@@ -323,7 +323,7 @@
     {
       "code": "EX-32",
       "name_es": "Formulario autorización de residencia por circunstancias excepcionales por razón de arraigo extraordinario (DA21º)",
-      "title_en": "Residence on exceptional circumstances: extraordinary arraigo (Additional Provision 21)",
+      "title_en": "Residence on grounds of exceptional circumstances: extraordinary arraigo (Additional Provision 21)",
       "title_uk": "Проживання за виняткових обставин: надзвичайний arraigo (додаткове положення 21)",
       "category": "exceptional",
       "pdf_url": "https://www.inclusion.gob.es/documents/d/migraciones/ex32-formulario-autorizacion-de-residencia-circunstancias-excepcionales-arraigo-extraordinaria-da21-.pdf",
