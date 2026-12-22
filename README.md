@@ -42,6 +42,8 @@ Found a changed link or a new form? Open an issue or a pull request.
 
 Data: [CC BY 4.0](LICENSE). The licence covers this list, not the ministry's forms. Credit: "Spain immigration forms dataset, guiaextranjeros.es".
 
+This dataset is compiled and maintained by [Guía Extranjeros](https://guiaextranjeros.es/en/legal/).
+
 ---
 
 ## Español
